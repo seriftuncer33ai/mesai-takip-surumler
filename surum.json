@@ -1,0 +1,19 @@
+{
+ "uygulama": {
+  "surumKodu": 51,
+  "surumAdi": "1.0.50",
+  "apk": "https://raw.githubusercontent.com/seriftuncer33ai/mesai-takip-surumler/main/surumler/MesaiTakip-1.0.50.apk",
+  "sha256": "cb1d31868d83e902a386ab571e411cc2149fce76e221709b0cc383af49af8bc3",
+  "notlar": "Uygulama artık yeni sürümleri ve hesaplama kuralı güncellemelerini kendisi denetliyor."
+ },
+ "kurallar": {
+  "surum": 1,
+  "enAzUygulama": 51,
+  "dosyalar": {
+   "calc.js": "09eddc22599b0fdf63f3cb9697c528953ea69815e9f800040fea2003e8b6be28",
+   "holidays.js": "fe49a5cbe6d67a0a3f462bf8bbe242e5c29ea7467d7ebcc553543b0f152f4f2c",
+   "earnings.js": "b83c9b8187ac457efb24a69afe7f97a325113f2f3fb538cfbc616e6e8531c394",
+   "benefit-settings.js": "aa66df824ec5a7db0bccc1703cc81f9acd69e3508ea0cd0bbc263f7f8c10abd3"
+  }
+ }
+}
