@@ -1,19 +1,19 @@
 {
  "uygulama": {
-  "surumKodu": 55,
-  "surumAdi": "1.0.54",
-  "apk": "https://raw.githubusercontent.com/seriftuncer33ai/mesai-takip-surumler/main/surumler/MesaiTakip-1.0.54.apk",
-  "sha256": "2b9f334df3d0ccd9f3a70486fb07da12cdd7dfa57f9e5f11e6ef54fc66929db4",
-  "notlar": "Kayıt girilmeyen hafta içi günlerde saat 20.00 hatırlatması: Çalışılmayan gün / İptal düğmeleri."
+  "surumKodu": 56,
+  "surumAdi": "1.0.55",
+  "apk": "https://raw.githubusercontent.com/seriftuncer33ai/mesai-takip-surumler/main/surumler/MesaiTakip-1.0.55.apk",
+  "sha256": "bbc1859d08acf66f273e8df0374f314870e5e1c3258b77604538d14501970d1d",
+  "notlar": "Akşam çağrısı için ikinci çalışma aralığı, pazar sonrası izin, tatilde görev seyahati, giyim/elektrik yardımı, yeni izin türleri, izin durumu, bordro arşivi, PDF paylaşma, Drive yedeği."
  },
  "kurallar": {
-  "surum": 4,
-  "enAzUygulama": 53,
+  "surum": 5,
+  "enAzUygulama": 56,
   "dosyalar": {
-   "calc.js": "e503b13d4e984c26e0fadcf8a07e5a4411950fa3ad52596aa2bd3b52ad1c3e69",
+   "calc.js": "434a4dd39c80bb94e087b7e4d37b4e2bc8015b294cb11e2b3069ed6ed9195309",
    "holidays.js": "fe49a5cbe6d67a0a3f462bf8bbe242e5c29ea7467d7ebcc553543b0f152f4f2c",
-   "earnings.js": "c9c0a704c9921086e427bb17533768495abd74e1fa43fac08cd419ddbdc7fdec",
-   "benefit-settings.js": "7f6f8a0c56c40f3e3a363b320003a2fc2c37ef399549741ded66174853524f25"
+   "earnings.js": "d29fc7a3a6ad766f73c70d68f929dadb261d1258d0e0d7c9feaff60603b78a59",
+   "benefit-settings.js": "bfcb0a5aec6c5a0652ceda06a527561f776131772fd5edb314ea8b115b393ee3"
   }
  }
 }
