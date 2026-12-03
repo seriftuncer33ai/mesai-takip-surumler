@@ -1,10 +1,10 @@
 {
  "uygulama": {
-  "surumKodu": 54,
-  "surumAdi": "1.0.53",
-  "apk": "https://raw.githubusercontent.com/seriftuncer33ai/mesai-takip-surumler/main/surumler/MesaiTakip-1.0.53.apk",
-  "sha256": "2560f72fbafedd8961510ee561bf7f9c165393d36666246be06628257d79dba6",
-  "notlar": "Hizmet teşvik primi hak edildiği gün telefon bildirimi (TİS Md. 101). Tatil çalışması hesap düzeltmeleri."
+  "surumKodu": 55,
+  "surumAdi": "1.0.54",
+  "apk": "https://raw.githubusercontent.com/seriftuncer33ai/mesai-takip-surumler/main/surumler/MesaiTakip-1.0.54.apk",
+  "sha256": "2b9f334df3d0ccd9f3a70486fb07da12cdd7dfa57f9e5f11e6ef54fc66929db4",
+  "notlar": "Kayıt girilmeyen hafta içi günlerde saat 20.00 hatırlatması: Çalışılmayan gün / İptal düğmeleri."
  },
  "kurallar": {
   "surum": 4,
