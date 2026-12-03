@@ -1,10 +1,10 @@
 {
  "uygulama": {
-  "surumKodu": 53,
-  "surumAdi": "1.0.52",
-  "apk": "https://raw.githubusercontent.com/seriftuncer33ai/mesai-takip-surumler/main/surumler/MesaiTakip-1.0.52.apk",
-  "sha256": "ffbe14c36fc3438e4cb003a152460c68fd631b4a9f119521bcc6c6b3e4549f45",
-  "notlar": "Güncelle'ye dokununca uygulama artık kendini günceller; indirilenlere dosya düşmez."
+  "surumKodu": 54,
+  "surumAdi": "1.0.53",
+  "apk": "https://raw.githubusercontent.com/seriftuncer33ai/mesai-takip-surumler/main/surumler/MesaiTakip-1.0.53.apk",
+  "sha256": "2560f72fbafedd8961510ee561bf7f9c165393d36666246be06628257d79dba6",
+  "notlar": "Hizmet teşvik primi hak edildiği gün telefon bildirimi (TİS Md. 101). Tatil çalışması hesap düzeltmeleri."
  },
  "kurallar": {
   "surum": 4,
