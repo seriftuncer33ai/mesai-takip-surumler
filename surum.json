@@ -7,12 +7,12 @@
   "notlar": "Ana ekran widget'ı: bugünün kaydı ve bu ayın toplamı (uzun basıp Widget'lar > Mesai Takip)."
  },
  "kurallar": {
-  "surum": 5,
+  "surum": 6,
   "enAzUygulama": 56,
   "dosyalar": {
    "calc.js": "434a4dd39c80bb94e087b7e4d37b4e2bc8015b294cb11e2b3069ed6ed9195309",
    "holidays.js": "fe49a5cbe6d67a0a3f462bf8bbe242e5c29ea7467d7ebcc553543b0f152f4f2c",
-   "earnings.js": "d29fc7a3a6ad766f73c70d68f929dadb261d1258d0e0d7c9feaff60603b78a59",
+   "earnings.js": "8b48a8f4be79e6d827cf49e899749028f5d02da04c3b565fea081cecb1ab1433",
    "benefit-settings.js": "bfcb0a5aec6c5a0652ceda06a527561f776131772fd5edb314ea8b115b393ee3"
   }
  }
