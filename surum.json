@@ -1,10 +1,10 @@
 {
  "uygulama": {
-  "surumKodu": 56,
-  "surumAdi": "1.0.55",
-  "apk": "https://raw.githubusercontent.com/seriftuncer33ai/mesai-takip-surumler/main/surumler/MesaiTakip-1.0.55.apk",
-  "sha256": "bbc1859d08acf66f273e8df0374f314870e5e1c3258b77604538d14501970d1d",
-  "notlar": "Akşam çağrısı için ikinci çalışma aralığı, pazar sonrası izin, tatilde görev seyahati, giyim/elektrik yardımı, yeni izin türleri, izin durumu, bordro arşivi, PDF paylaşma, Drive yedeği."
+  "surumKodu": 57,
+  "surumAdi": "1.0.56",
+  "apk": "https://raw.githubusercontent.com/seriftuncer33ai/mesai-takip-surumler/main/surumler/MesaiTakip-1.0.56.apk",
+  "sha256": "0023a607a6c316f795c20db29061c1208f6f7d504dca68922a90fbf0d9b9f43d",
+  "notlar": "Ana ekran widget'ı: bugünün kaydı ve bu ayın toplamı (uzun basıp Widget'lar > Mesai Takip)."
  },
  "kurallar": {
   "surum": 5,
