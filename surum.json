@@ -1,19 +1,19 @@
 {
  "uygulama": {
-  "surumKodu": 51,
-  "surumAdi": "1.0.50",
-  "apk": "https://raw.githubusercontent.com/seriftuncer33ai/mesai-takip-surumler/main/surumler/MesaiTakip-1.0.50.apk",
-  "sha256": "cb1d31868d83e902a386ab571e411cc2149fce76e221709b0cc383af49af8bc3",
-  "notlar": "Uygulama artık yeni sürümleri ve hesaplama kuralı güncellemelerini kendisi denetliyor."
+  "surumKodu": 52,
+  "surumAdi": "1.0.51",
+  "apk": "https://raw.githubusercontent.com/seriftuncer33ai/mesai-takip-surumler/main/surumler/MesaiTakip-1.0.51.apk",
+  "sha256": "c8b450248ca22a92a3640318e42a7e3e096e1a812b556b2fe5a5129fc6b77ffd",
+  "notlar": "Kayıt girilmeyen geçmiş hafta içi günler artık çalışılmayan gün sayılıyor ve bu günlere yemek verilmiyor."
  },
  "kurallar": {
-  "surum": 1,
-  "enAzUygulama": 51,
+  "surum": 2,
+  "enAzUygulama": 52,
   "dosyalar": {
-   "calc.js": "09eddc22599b0fdf63f3cb9697c528953ea69815e9f800040fea2003e8b6be28",
+   "calc.js": "366af6174b7d93a1a7249714b264eee886455bba09b21b1344bbc8ac3be53726",
    "holidays.js": "fe49a5cbe6d67a0a3f462bf8bbe242e5c29ea7467d7ebcc553543b0f152f4f2c",
-   "earnings.js": "b83c9b8187ac457efb24a69afe7f97a325113f2f3fb538cfbc616e6e8531c394",
-   "benefit-settings.js": "aa66df824ec5a7db0bccc1703cc81f9acd69e3508ea0cd0bbc263f7f8c10abd3"
+   "earnings.js": "861c8a79aef0c5999a743f06fc6278525f4988c7227282b29be7f6d28d6e156f",
+   "benefit-settings.js": "6d955ef02c576f02340cd11abb23c625fbb2f1227aad8688f044684f32867e6b"
   }
  }
 }
