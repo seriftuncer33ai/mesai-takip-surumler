@@ -7,13 +7,13 @@
   "notlar": "Güncelle'ye dokununca uygulama artık kendini günceller; indirilenlere dosya düşmez."
  },
  "kurallar": {
-  "surum": 3,
+  "surum": 4,
   "enAzUygulama": 53,
   "dosyalar": {
-   "calc.js": "366af6174b7d93a1a7249714b264eee886455bba09b21b1344bbc8ac3be53726",
+   "calc.js": "e503b13d4e984c26e0fadcf8a07e5a4411950fa3ad52596aa2bd3b52ad1c3e69",
    "holidays.js": "fe49a5cbe6d67a0a3f462bf8bbe242e5c29ea7467d7ebcc553543b0f152f4f2c",
-   "earnings.js": "87787d89150bc2e3a9cfe5545a062933177f71febc2120667f4700a2c0513e83",
-   "benefit-settings.js": "6d955ef02c576f02340cd11abb23c625fbb2f1227aad8688f044684f32867e6b"
+   "earnings.js": "c9c0a704c9921086e427bb17533768495abd74e1fa43fac08cd419ddbdc7fdec",
+   "benefit-settings.js": "7f6f8a0c56c40f3e3a363b320003a2fc2c37ef399549741ded66174853524f25"
   }
  }
 }
