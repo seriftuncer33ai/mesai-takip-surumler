@@ -1,14 +1,14 @@
 {
  "uygulama": {
-  "surumKodu": 52,
-  "surumAdi": "1.0.51",
-  "apk": "https://raw.githubusercontent.com/seriftuncer33ai/mesai-takip-surumler/main/surumler/MesaiTakip-1.0.51.apk",
-  "sha256": "c8b450248ca22a92a3640318e42a7e3e096e1a812b556b2fe5a5129fc6b77ffd",
-  "notlar": "Kayıt girilmeyen geçmiş hafta içi günler artık çalışılmayan gün sayılıyor ve bu günlere yemek verilmiyor."
+  "surumKodu": 53,
+  "surumAdi": "1.0.52",
+  "apk": "https://raw.githubusercontent.com/seriftuncer33ai/mesai-takip-surumler/main/surumler/MesaiTakip-1.0.52.apk",
+  "sha256": "ffbe14c36fc3438e4cb003a152460c68fd631b4a9f119521bcc6c6b3e4549f45",
+  "notlar": "Güncelle'ye dokununca uygulama artık kendini günceller; indirilenlere dosya düşmez."
  },
  "kurallar": {
   "surum": 2,
-  "enAzUygulama": 52,
+  "enAzUygulama": 53,
   "dosyalar": {
    "calc.js": "366af6174b7d93a1a7249714b264eee886455bba09b21b1344bbc8ac3be53726",
    "holidays.js": "fe49a5cbe6d67a0a3f462bf8bbe242e5c29ea7467d7ebcc553543b0f152f4f2c",
