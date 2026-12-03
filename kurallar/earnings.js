@@ -1,7 +1,12 @@
 (function(root){'use strict';
 const cents=n=>Math.round((Number(n||0)+Number.EPSILON)*100),money=n=>n/100,num=n=>Number.isFinite(+n)?Math.max(0,+n):0;
 const defaults={difficultyPercent:27,maintenancePercent:14,sgtRate:181.47,ygtRate:218.05,itisRate:244.28,chiefRate:192.77,mealRate:345.80,landRate:286.67,socialMonthly:5551.84,foodMonthly:1066.19,extraMonthly:0,serviceYearRate:26.91,union:true,priorTaxBase:0,clothingYearly:0,electricityNet:0};
-const bonusSchedule=[['2026-01-26',13,'Tediye İkramiyesi'],['2026-03-16',13,'Tediye İkramiyesi'],['2026-04-08',20,'Sendika İkramiyesi'],['2026-05-22',13,'Tediye İkramiyesi'],['2026-09-18',20,'Sendika İkramiyesi'],['2026-11-20',20,'Sendika İkramiyesi'],['2026-12-18',13,'Tediye İkramiyesi']];
+// Tediye ikramiyesi (13 yevmiye, 6772 s. Yasa, TİS Md. 89/a): tarihler Cumhurbaşkanlığı Kararnamesi ile belirlenir, her yıl kararname çıkınca buraya eklenir.
+const tediyeSchedule=[['2026-01-26',13,'Tediye İkramiyesi'],['2026-03-16',13,'Tediye İkramiyesi'],['2026-05-22',13,'Tediye İkramiyesi'],['2026-12-18',13,'Tediye İkramiyesi']];
+// Sendika ikramiyesi (TİS Md. 89/b): her yıl 08 Nisan, 18 Eylül, 20 Kasım, 20'şer günlük çıplak yevmiye. Yeni TİS'te tarihler değişirse yalnız bu satır güncellenir.
+const UNION_BONUS_DAYS=['04-08','09-18','11-20'],UNION_BONUS_FROM=2025,UNION_BONUS_TO=2045;
+const unionSchedule=[];for(let y=UNION_BONUS_FROM;y<=UNION_BONUS_TO;y++)for(const md of UNION_BONUS_DAYS)unionSchedule.push([y+'-'+md,20,'Sendika İkramiyesi']);
+const bonusSchedule=[...tediyeSchedule,...unionSchedule].sort((a,b)=>a[0]<b[0]?-1:a[0]>b[0]?1:0);
 // Yıllık vergi/SGK değerleri. Her yıl Resmî Gazete'de yayımlananlar buraya yeni bir yıl olarak eklenir (yalnız veri).
 // dilimler: [üst sınır TL, oran]; sgkTavan aylık TL; asgariBrut aylık TL; yemekIstisna günlük TL.
 const TAX_YEARS={2026:{dilimler:[[190000,.15],[400000,.20],[1500000,.27],[5300000,.35],[Infinity,.40]],sgkTavan:297270,asgariBrut:33030,yemekIstisna:300}};
